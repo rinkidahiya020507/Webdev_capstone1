@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rinki — a modern travel agency. Discover curated tour packages, popular destinations and traveller reviews, and enquire about your next adventure.">
+  <meta name="theme-color" content="#1667d9">
+  <title>Rinki — Travel Agency | Tours, Destinations &amp; Holiday Packages</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <!-- Google Fonts: Poppins (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Accessibility: skip navigation link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ Header / Navigation ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Rinki — back to top">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
+          <circle cx="16" cy="16" r="15" fill="#1667d9"/>
+          <path d="M22.5 9.5l-4.1 9.6-6.9 4.4 1.9-7.9z" fill="#fff"/>
+          <circle cx="16" cy="16" r="2.2" fill="#f5a623"/>
+        </svg>
+        <span class="brand-name">Rinki</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary btn-small header-cta" href="#contact">Book Now</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ Hero / Banner ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero-bg" src="images/hero.jpg"
+           alt="Travellers canoeing across a turquoise alpine lake surrounded by forested mountains at sunrise"
+           width="1920" height="960">
+      <div class="container hero-content">
+        <p class="hero-eyebrow">✦ Trusted by 25,000+ travellers since 2011</p>
+        <h1 id="hero-title">Explore the World with <span class="accent">Rinki</span></h1>
+        <p class="hero-tagline">
+          Your adventure starts here. Discover breathtaking destinations, hand-crafted
+          tour packages and unforgettable experiences — planned by experts, priced fairly.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-accent btn-large" href="#packages">Start Your Journey</a>
+          <a class="btn btn-ghost btn-large" href="#destinations">Browse Destinations</a>
+        </div>
+        <dl class="hero-stats">
+          <div class="stat">
+            <dt>Destinations</dt>
+            <dd>28+<span>countries covered</span></dd>
+          </div>
+          <div class="stat">
+            <dt>Travellers</dt>
+            <dd>25,000+<span>happy explorers</span></dd>
+          </div>
+          <div class="stat">
+            <dt>Rating</dt>
+            <dd>4.9<span>average trip rating</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ Popular Destinations ============ -->
+    <section class="section" id="destinations" aria-labelledby="destinations-title">
+      <div class="container">
+        <p class="section-eyebrow">Where to next?</p>
+        <h2 class="section-title" id="destinations-title">Popular Destinations</h2>
+        <p class="section-sub">
+          Hand-picked places our travellers love most — from island escapes to buzzing city breaks.
+        </p>
+
+        <div class="dest-grid">
+          <article class="dest-card">
+            <figure class="card-media">
+              <img src="images/dest-maldives.jpg" loading="lazy" width="900" height="600"
+                   alt="Palm-fringed white sand beach with turquoise water in the Maldives">
+            </figure>
+            <div class="dest-body">
+              <h3><a href="#packages">Maldives</a></h3>
+              <p>Overwater villas, coral reefs and unreal sunsets over the Indian Ocean.</p>
+              <p class="dest-meta"><span class="price-tag">from ₹1,09,999</span><span>18 tours</span></p>
+            </div>
+          </article>
+
+          <article class="dest-card">
+            <figure class="card-media">
+              <img src="images/dest-paris.jpg" loading="lazy" width="900" height="600"
+                   alt="The Eiffel Tower rising above classic Parisian rooftops on a clear morning">
+            </figure>
+            <div class="dest-body">
+              <h3><a href="#packages">Paris</a></h3>
+              <p>Cafés, museums and golden-hour strolls along the Seine.</p>
+              <p class="dest-meta"><span class="price-tag">from ₹1,59,999</span><span>12 tours</span></p>
+            </div>
+          </article>
+
+          <article class="dest-card">
+            <figure class="card-media">
+              <img src="images/dest-bali.jpg" loading="lazy" width="900" height="600"
+                   alt="Lush green rice terraces carved into the hills of Bali, Indonesia">
+            </figure>
+            <div class="dest-body">
+              <h3><a href="#packages">Bali</a></h3>
+              <p>Emerald rice terraces, temples and surf beaches with a rich culture.</p>
+              <p class="dest-meta"><span class="price-tag">from ₹74,999</span><span>15 tours</span></p>
+            </div>
+          </article>
+
+          <article class="dest-card">
+            <figure class="card-media">
+              <img src="images/dest-newyork.jpg" loading="lazy" width="900" height="600"
+                   alt="Lower Manhattan skyline with One World Trade Center seen across the water">
+            </figure>
+            <div class="dest-body">
+              <h3><a href="#packages">New York</a></h3>
+              <p>Skyline views, Broadway nights and a city that never sleeps.</p>
+              <p class="dest-meta"><span class="price-tag">from ₹1,34,999</span><span>9 tours</span></p>
+            </div>
+          </article>
+
+          <article class="dest-card">
+            <figure class="card-media">
+              <img src="images/dest-santorini.jpg" loading="lazy" width="900" height="600"
+                   alt="Whitewashed houses with blue domes overlooking the caldera in Santorini, Greece">
+            </figure>
+            <div class="dest-body">
+              <h3><a href="#packages">Santorini</a></h3>
+              <p>Blue-domed villages perched above a deep-blue volcanic caldera.</p>
+              <p class="dest-meta"><span class="price-tag">from ₹99,999</span><span>7 tours</span></p>
+            </div>
+          </article>
+
+          <article class="dest-card">
+            <figure class="card-media">
+              <img src="images/dest-tokyo.jpg" loading="lazy" width="900" height="600"
+                   alt="Neon-lit Tokyo street lined with towered buildings at dusk">
+            </figure>
+            <div class="dest-body">
+              <h3><a href="#packages">Tokyo</a></h3>
+              <p>Neon streets, ancient shrines and the world's best food city.</p>
+              <p class="dest-meta"><span class="price-tag">from ₹1,19,999</span><span>11 tours</span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Tour Packages (with filter sidebar) ============ -->
+    <section class="section section-soft" id="packages" aria-labelledby="packages-title">
+      <div class="container packages-layout">
+
+        <!-- Sidebar / Filters (visual only, no JavaScript) -->
+        <aside class="filters" aria-labelledby="filters-title">
+          <h2 class="filters-title" id="filters-title">Plan Your Trip</h2>
+
+          <form action="#" method="get">
+            <p class="filters-note">Quick filter — visual demo, no JavaScript needed.</p>
+
+            <label class="filter-label" for="filter-month">Travel month</label>
+            <select class="filter-select" id="filter-month" name="month">
+              <option>Any month</option>
+              <option>January — March</option>
+              <option>April — June</option>
+              <option>July — September</option>
+              <option>October — December</option>
+            </select>
+
+            <fieldset class="filter-group">
+              <legend>Budget per person</legend>
+              <label><input type="radio" name="budget" value="any" checked> Any budget</label>
+              <label><input type="radio" name="budget" value="under-85000"> Under ₹85,000</label>
+              <label><input type="radio" name="budget" value="85000-170000"> ₹85,000 – ₹1,70,000</label>
+              <label><input type="radio" name="budget" value="above-170000"> Above ₹1,70,000</label>
+            </fieldset>
+
+            <fieldset class="filter-group">
+              <legend>Trip length</legend>
+              <label><input type="radio" name="length" value="any" checked> Any duration</label>
+              <label><input type="radio" name="length" value="short"> 1 – 5 days</label>
+              <label><input type="radio" name="length" value="medium"> 6 – 10 days</label>
+              <label><input type="radio" name="length" value="long"> 10+ days</label>
+            </fieldset>
+
+            <fieldset class="filter-group">
+              <legend>Experience style</legend>
+              <label><input type="checkbox" name="style" value="beach"> Beach &amp; islands</label>
+              <label><input type="checkbox" name="style" value="mountain"> Mountains &amp; trekking</label>
+              <label><input type="checkbox" name="style" value="city"> City &amp; culture</label>
+              <label><input type="checkbox" name="style" value="wildlife"> Wildlife &amp; safari</label>
+            </fieldset>
+
+            <button class="btn btn-primary btn-block" type="submit">Show matching trips</button>
+          </form>
+        </aside>
+
+        <!-- Package cards -->
+        <div class="packages-content">
+          <p class="section-eyebrow">Curated for you</p>
+          <h2 class="section-title" id="packages-title">Featured Tour Packages</h2>
+          <p class="section-sub">
+            All-inclusive itineraries with stays, transfers and guided experiences — just pack your bags.
+          </p>
+
+          <div class="package-grid">
+
+            <article class="package-card">
+              <figure class="card-media">
+                <img src="images/pkg-alps.jpg" loading="lazy" width="900" height="600"
+                     alt="Hiker standing on a ridge overlooking snow-capped peaks of the Swiss Alps">
+                <span class="badge">Best Seller</span>
+              </figure>
+              <div class="package-body">
+                <h3>Swiss Alps Adventure</h3>
+                <p class="package-loc">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                  Interlaken &amp; Zermatt, Switzerland
+                </p>
+                <p class="package-desc">
+                  Cable cars above glaciers, lakeside villages and a ride on the legendary Glacier Express.
+                </p>
+                <ul class="package-facts" aria-label="Trip facts">
+                  <li>⏱ 6 days</li>
+                  <li>👥 Max 12</li>
+                  <li>★ 4.9 (214)</li>
+                </ul>
+                <details class="itinerary">
+                  <summary>View day-by-day itinerary</summary>
+                  <ol>
+                    <li><strong>Day 1:</strong> Arrive Zurich, scenic train to Interlaken, welcome dinner.</li>
+                    <li><strong>Day 2:</strong> Harder Kulm viewpoint &amp; Lake Brienz cruise.</li>
+                    <li><strong>Day 3:</strong> Jungfraujoch "Top of Europe" excursion.</li>
+                    <li><strong>Day 4:</strong> Transfer to Zermatt, car-free village walk.</li>
+                    <li><strong>Day 5:</strong> Gornergrat railway &amp; Matterhorn viewpoints.</li>
+                    <li><strong>Day 6:</strong> Glacier Express to Zurich, departure.</li>
+                  </ol>
+                </details>
+                <div class="package-footer">
+                  <p class="price"><span>from</span> ₹1,09,999 <em>/ person</em></p>
+                  <a class="btn btn-primary btn-small" href="#contact">Enquire Now</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="package-card">
+              <figure class="card-media">
+                <img src="images/pkg-iceland.jpg" loading="lazy" width="900" height="600"
+                     alt="Camper stargazing beside a glowing tent under a mountain night sky in Iceland">
+                <span class="badge">New</span>
+              </figure>
+              <div class="package-body">
+                <h3>Iceland Northern Lights</h3>
+                <p class="package-loc">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                  Reykjavík &amp; Golden Circle, Iceland
+                </p>
+                <p class="package-desc">
+                  Chase the aurora across black-sand beaches, geysers and glacier lagoons.
+                </p>
+                <ul class="package-facts" aria-label="Trip facts">
+                  <li>⏱ 5 days</li>
+                  <li>👥 Max 10</li>
+                  <li>★ 4.8 (167)</li>
+                </ul>
+                <details class="itinerary">
+                  <summary>View day-by-day itinerary</summary>
+                  <ol>
+                    <li><strong>Day 1:</strong> Arrive Reykjavík, Harbour &amp; Hallgrímskirkja walk.</li>
+                    <li><strong>Day 2:</strong> Golden Circle — Þingvellir, Geysir, Gullfoss.</li>
+                    <li><strong>Day 3:</strong> South coast waterfalls &amp; black-sand beaches.</li>
+                    <li><strong>Day 4:</strong> Jökulsárlón glacier lagoon, aurora hunt.</li>
+                    <li><strong>Day 5:</strong> Blue Lagoon soak, transfer to Keflavík.</li>
+                  </ol>
+                </details>
+                <div class="package-footer">
+                  <p class="price"><span>from</span> ₹1,59,999 <em>/ person</em></p>
+                  <a class="btn btn-primary btn-small" href="#contact">Enquire Now</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="package-card">
+              <figure class="card-media">
+                <img src="images/pkg-safari.jpg" loading="lazy" width="900" height="600"
+                     alt="Elephants walking across golden savannah grassland during an African safari">
+              </figure>
+              <div class="package-body">
+                <h3>Kenya Safari Express</h3>
+                <p class="package-loc">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                  Masai Mara &amp; Lake Nakuru, Kenya
+                </p>
+                <p class="package-desc">
+                  Sunrise game drives, the Big Five and nights under canvas in classic safari camps.
+                </p>
+                <ul class="package-facts" aria-label="Trip facts">
+                  <li>⏱ 7 days</li>
+                  <li>👥 Max 8</li>
+                  <li>★ 4.9 (231)</li>
+                </ul>
+                <details class="itinerary">
+                  <summary>View day-by-day itinerary</summary>
+                  <ol>
+                    <li><strong>Day 1:</strong> Arrive Nairobi, safari briefing &amp; giraffe centre.</li>
+                    <li><strong>Day 2:</strong> Drive to Masai Mara, afternoon game drive.</li>
+                    <li><strong>Day 3:</strong> Full-day Mara game drives with picnic lunch.</li>
+                    <li><strong>Day 4:</strong> Maasai village visit &amp; sundowner bush dinner.</li>
+                    <li><strong>Day 5:</strong> Lake Nakuru — rhinos &amp; flamingos.</li>
+                    <li><strong>Day 6:</strong> Naivasha boat safari, return to Nairobi.</li>
+                    <li><strong>Day 7:</strong> Elephant orphanage, departure.</li>
+                  </ol>
+                </details>
+                <div class="package-footer">
+                  <p class="price"><span>from</span> ₹1,84,999 <em>/ person</em></p>
+                  <a class="btn btn-primary btn-small" href="#contact">Enquire Now</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="package-card">
+              <figure class="card-media">
+                <img src="images/pkg-maldives.jpg" loading="lazy" width="900" height="600"
+                     alt="Palm leaf shadow falling across white tropical sand beside clear blue water">
+                <span class="badge">Honeymoon Pick</span>
+              </figure>
+              <div class="package-body">
+                <h3>Maldives Overwater Escape</h3>
+                <p class="package-loc">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+                  North Malé Atoll, Maldives
+                </p>
+                <p class="package-desc">
+                  Overwater villa, house-reef snorkelling and candle-lit dinners on the sandbank.
+                </p>
+                <ul class="package-facts" aria-label="Trip facts">
+                  <li>⏱ 5 days</li>
+                  <li>👥 Couples</li>
+                  <li>★ 4.9 (302)</li>
+                </ul>
+                <details class="itinerary">
+                  <summary>View day-by-day itinerary</summary>
+                  <ol>
+                    <li><strong>Day 1:</strong> Seaplane transfer, overwater villa check-in.</li>
+                    <li><strong>Day 2:</strong> House-reef snorkelling &amp; sunset dolphin cruise.</li>
+                    <li><strong>Day 3:</strong> Sandbank picnic &amp; couples' spa session.</li>
+                    <li><strong>Day 4:</strong> Glass-bottom kayak &amp; beach cinema night.</li>
+                    <li><strong>Day 5:</strong> Breakfast over the lagoon, departure.</li>
+                  </ol>
+                </details>
+                <div class="package-footer">
+                  <p class="price"><span>from</span> ₹1,24,999 <em>/ person</em></p>
+                  <a class="btn btn-primary btn-small" href="#contact">Enquire Now</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Why Travel With Us ============ -->
+    <section class="section story" aria-labelledby="story-title">
+      <div class="container story-layout">
+        <figure class="story-media">
+          <img src="images/about.jpg" loading="lazy" width="1100" height="733"
+               alt="Traveller's flat lay with a map, camera, passport and sunglasses ready for a trip">
+          <figcaption class="story-badge">
+            <strong>15+</strong>
+            <span>years of crafting trips</span>
+          </figcaption>
+        </figure>
+        <div class="story-text">
+          <p class="section-eyebrow">Why Rinki</p>
+          <h2 class="section-title" id="story-title">Travel Experts Who Plan Every Detail</h2>
+          <p>
+            From your first enquiry to the flight home, a dedicated trip planner handles
+            stays, transfers and experiences — so you can focus on the view, not the logistics.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <svg class="icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.4l-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg>
+              <span><strong>Handpicked stays</strong> — every hotel audited in person by our team.</span>
+            </li>
+            <li>
+              <svg class="icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.4l-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg>
+              <span><strong>Transparent pricing</strong> — no hidden fees; what you see is what you pay.</span>
+            </li>
+            <li>
+              <svg class="icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.4l-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg>
+              <span><strong>24×7 on-trip support</strong> — real humans on call in every time zone.</span>
+            </li>
+            <li>
+              <svg class="icon-check" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.2 14.4l-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4z"/></svg>
+              <span><strong>Flexible cancellations</strong> — free date changes up to 15 days out.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Reviews / Testimonials ============ -->
+    <section class="section section-soft" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <p class="section-eyebrow">Traveller stories</p>
+        <h2 class="section-title" id="reviews-title">What Our Travellers Say</h2>
+        <p class="section-sub">Rated 4.9 out of 5 across 3,200+ verified trip reviews.</p>
+
+        <div class="review-grid">
+          <figure class="review-card">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="sr-only">Rated 5 out of 5 stars</span>
+            <blockquote>
+              “Rinki made ordering our Bali trip so easy and quick! Every transfer was on time,
+              the villa was exactly as shown, and the itinerary felt personal.”
+            </blockquote>
+            <figcaption class="review-author">
+              <img class="avatar" src="images/avatar-1.jpg" loading="lazy" width="56" height="56"
+                   alt="Portrait of Sneha M., Rinki traveller">
+              <span>
+                <strong>Sneha M.</strong>
+                <small>Bali Cultural Retreat · December 2025</small>
+              </span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="sr-only">Rated 5 out of 5 stars</span>
+            <blockquote>
+              “Great selection of destinations and amazing offers. Our safari guide in Kenya was
+              phenomenal — we saw all of the Big Five in two days. Highly recommend!”
+            </blockquote>
+            <figcaption class="review-author">
+              <img class="avatar" src="images/avatar-2.jpg" loading="lazy" width="56" height="56"
+                   alt="Portrait of Rohit K., Rinki traveller">
+              <span>
+                <strong>Rohit K.</strong>
+                <small>Kenya Safari Express · August 2025</small>
+              </span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="sr-only">Rated 5 out of 5 stars</span>
+            <blockquote>
+              “The app and support are super friendly — the team answered every question within
+              minutes. Santorini at sunset was beyond anything we imagined. 10/10!”
+            </blockquote>
+            <figcaption class="review-author">
+              <img class="avatar" src="images/avatar-3.jpg" loading="lazy" width="56" height="56"
+                   alt="Portrait of Emily R., Rinki traveller">
+              <span>
+                <strong>Emily R.</strong>
+                <small>Greek Isles Hopper · September 2025</small>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Inquiry / Contact Form ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+
+        <div class="contact-info">
+          <p class="section-eyebrow">Contact us</p>
+          <h2 class="section-title" id="contact-title">Plan a Trip? Talk to Us</h2>
+          <p>
+            Tell us where you dream of going and a trip planner will get back to you
+            within 24 hours with a free, no-obligation itinerary.
+          </p>
+          <address>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Office</span>
+                <a href="https://maps.google.com/?q=Connaught+Place+New+Delhi" target="_blank" rel="noopener">14 Skyline House, Connaught Place, New Delhi 110001</a>
+              </li>
+              <li>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+911140001234">+91 11 4000 1234</a>
+              </li>
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:hello@Rinki.example">hello@Rinki.example</a>
+              </li>
+              <li>
+                <span class="contact-label">Hours</span>
+                Mon – Sat, 9:00 am – 7:00 pm IST
+              </li>
+            </ul>
+          </address>
+        </div>
+
+        <form class="inquiry-form" action="#" method="get">
+          <h3 class="form-title">Trip Enquiry Form</h3>
+
+          <div class="form-row">
+            <p class="form-field">
+              <label for="full-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="full-name" name="full-name" placeholder="e.g. Aarav Sharma" autocomplete="name" required>
+            </p>
+            <p class="form-field">
+              <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            </p>
+          </div>
+
+          <div class="form-row">
+            <p class="form-field">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98XXX XXXXX" autocomplete="tel">
+            </p>
+            <p class="form-field">
+              <label for="travellers">Number of travellers <span class="req" aria-hidden="true">*</span></label>
+              <input type="number" id="travellers" name="travellers" placeholder="2" min="1" max="20" required>
+            </p>
+          </div>
+
+          <div class="form-row">
+            <p class="form-field">
+              <label for="destination">Preferred destination <span class="req" aria-hidden="true">*</span></label>
+              <select id="destination" name="destination" required>
+                <option value="" selected disabled>Choose a destination…</option>
+                <option>Maldives</option>
+                <option>Paris</option>
+                <option>Bali</option>
+                <option>New York</option>
+                <option>Santorini</option>
+                <option>Tokyo</option>
+                <option>Swiss Alps</option>
+                <option>Iceland</option>
+                <option>Kenya Safari</option>
+                <option>Somewhere else (tell us below!)</option>
+              </select>
+            </p>
+            <p class="form-field">
+              <label for="travel-date">Approx. travel date</label>
+              <input type="date" id="travel-date" name="travel-date">
+            </p>
+          </div>
+
+          <p class="form-field">
+            <label for="message">Tell us about your dream trip <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="5" required
+                      placeholder="Rough dates, budget, must-see places, celebrations…"></textarea>
+          </p>
+
+          <p class="form-check">
+            <input type="checkbox" id="newsletter" name="newsletter" checked>
+            <label for="newsletter">Send me deal alerts &amp; travel inspiration (one email a month).</label>
+          </p>
+
+          <button class="btn btn-accent btn-large btn-block" type="submit">Send My Enquiry</button>
+          <p class="form-note"><span class="req" aria-hidden="true">*</span> Required fields — this demo form does not send data anywhere.</p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#home" aria-label="Rinki — back to top">
+          <svg class="brand-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false">
+            <circle cx="16" cy="16" r="15" fill="#f5a623"/>
+            <path d="M22.5 9.5l-4.1 9.6-6.9 4.4 1.9-7.9z" fill="#101828"/>
+            <circle cx="16" cy="16" r="2.2" fill="#fff"/>
+          </svg>
+          <span class="brand-name">Rinki</span>
+        </a>
+        <p>
+          Small-group and private tours to 28+ countries — crafted by travellers,
+          for travellers, since 2011.
+        </p>
+        <ul class="social-list" aria-label="Rinki on social media">
+          <li>
+            <a href="#" aria-label="Rinki on Instagram">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Rinki on X (formerly Twitter)">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Rinki on Facebook">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Rinki on YouTube">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer — quick links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#destinations">Popular Destinations</a></li>
+          <li><a href="#packages">Tour Packages</a></li>
+          <li><a href="#reviews">Traveller Reviews</a></li>
+          <li><a href="#contact">Trip Enquiry</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Footer — company links">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#home">About Rinki</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Travel Blog</a></li>
+          <li><a href="#">Partner With Us</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Footer — support links">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#">Help Centre</a></li>
+          <li><a href="#">Cancellation Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Rinki Travels. All rights reserved.</p>
+        <p>Crafted with HTML5 &amp; CSS3 — no JavaScript used.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
