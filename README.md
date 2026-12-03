@@ -74,7 +74,7 @@ https://capstone-rinki-travles.vercel.app
 **Optional — GitHub Pages:**
 After enabling GitHub Pages on this repository (Settings → Pages → deploy from
 `main`), the site can also be viewed at:
-``
+`https://github.com/rinkidahiya020507/Webdev_capstone1.git`
 
 ## Screenshots
 
