@@ -1,14 +1,14 @@
-# Voyara — Travel Agency Website 🌍
+# Rinki—Travel Agency Website 🌍
 
 **Capstone Project — Web Dev I Lab Assignment 5 (Responsive Website Project)**
-**Student:** Mehul Sharma
+**Student:** Rinki
 
 ## Project Title & Theme
 
 **Theme chosen:** Travel Agency Website — tour packages with banners, reviews,
 itinerary sections, and an inquiry form.
 
-**Voyara** is a fully responsive, static travel-agency landing page built with
+**Rinki** is a fully responsive, static travel-agency landing page built with
 **only HTML5 and CSS3** (no JavaScript). It demonstrates real-world layout,
 semantic structure, and visual design: a hero banner, destination cards, a
 filterable tour-packages section with day-by-day itineraries, traveller
@@ -22,7 +22,7 @@ reviews, and a trip inquiry form.
 | 2 | **Hero / Banner** | Full-width image banner with title, tagline, two CTA buttons and quick stats. Staggered **fade-up keyframe animation** and a subtle hero image zoom. |
 | 3 | **Popular Destinations** | CSS Grid of 6 destination cards (image, description, starting price, tour count) with hover lift + image zoom effects. |
 | 4 | **Tour Packages + Filter Sidebar** | `<aside>` filter panel (month dropdown, budget / trip-length radio groups, experience-style checkboxes — visual only, no JS) beside a 2-column Grid of 4 package cards. Each card has a **`<details>` day-by-day itinerary accordion**, trip facts, price and CTA. |
-| 5 | **Why Voyara** | Split layout with image + floating "15+ years" badge and a feature checklist with SVG icons. |
+| 5 | **Why Rinki** | Split layout with image + floating "15+ years" badge and a feature checklist with SVG icons. |
 | 6 | **Traveller Reviews** | Grid of 3 testimonial cards with star ratings, quotes and reviewer avatars. |
 | 7 | **Trip Inquiry Form** | Semantic form with required-field validation, labels, placeholders, select, date, number and textarea inputs, plus office/phone/email details. |
 | 8 | **Footer** | 4-column footer with brand blurb, internal links, SVG social icons (with `aria-label`s) and a copyright bar. |
@@ -69,12 +69,12 @@ No build step or dependencies — it is a pure static site.
 3. Visit `http://localhost:8000` (if using a server).
 
 **Live deployment (Vercel):**
-https://capstone-mehulsharma-lab5.vercel.app
+https://capstone-rinki-travles.vercel.app
 
 **Optional — GitHub Pages:**
 After enabling GitHub Pages on this repository (Settings → Pages → deploy from
 `main`), the site can also be viewed at:
-`https://mehul00000.github.io/capstone-MehulSharma-lab5/`
+``
 
 ## Screenshots
 
@@ -84,7 +84,7 @@ After enabling GitHub Pages on this repository (Settings → Pages → deploy fr
 ## Project Structure
 
 ```
-capstone-MehulSharma-lab5/
+capstone-/
 ├── index.html          # Semantic HTML5 markup
 ├── style.css           # All styling: variables, Flexbox/Grid, media queries
 ├── images/             # Optimized site images + SVG favicon
@@ -93,8 +93,3 @@ capstone-MehulSharma-lab5/
 ├── screenshot-mobile.png
 └── README.md
 ```
-
-## Credits
-
-- Photos: [Unsplash](https://unsplash.com) (free to use under the Unsplash License)
-- Fonts: [Google Fonts](https://fonts.google.com) — Poppins & Inter
